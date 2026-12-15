@@ -1,0 +1,36 @@
+{
+  "best_model": "Random Forest Regressor",
+  "train_rows": 787,
+  "test_rows": 199,
+  "total_rows": 986,
+  "random_state": 42,
+  "features": [
+    "brand",
+    "device_category",
+    "cpu_series",
+    "cpu_core_count",
+    "ram_gb",
+    "storage_gb",
+    "display_size_inch",
+    "display_width_px",
+    "display_height_px",
+    "gpu_vram_gb"
+  ],
+  "metrics": {
+    "Linear Regression": {
+      "mae": 12468.69464934687,
+      "rmse": 18658.382810321844,
+      "r2": 0.8917201348864668
+    },
+    "Decision Tree Regressor": {
+      "mae": 10411.65284757119,
+      "rmse": 19044.423237455656,
+      "r2": 0.8871931799722745
+    },
+    "Random Forest Regressor": {
+      "mae": 9336.306241757924,
+      "rmse": 15472.621600748189,
+      "r2": 0.9255392310484181
+    }
+  }
+}
